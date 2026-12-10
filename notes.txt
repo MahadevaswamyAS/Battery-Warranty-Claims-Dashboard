@@ -1,0 +1,38 @@
+BATTERY WARRANTY CLAIMS DASHBOARD – PROJECT NOTES
+================================================
+
+1. FUTURE IMPROVEMENTS
+----------------------
+If I had more time, I would add:
+
+- MongoDB database integration.
+- Secure staff login and authentication.
+- Admin, Staff and Approver roles.
+- Detailed claim history and audit logs.
+- Email notifications for status updates.
+- Battery invoice and image uploads.
+- Advanced analytics and reports.
+- Excel and PDF export functionality.
+- Deployment on the company's own server.
+
+
+2. AI TOOLS USED
+----------------
+Google Antigravity:
+Used for dashboard development, code generation and UI design assistance.
+
+ChatGPT:
+Used for project planning, understanding requirements, preparing prompts and documentation.
+
+
+3. CURRENT LIMITATIONS
+----------------------
+- Uses fictional sample battery warranty claims.
+- Data is stored in browser LocalStorage.
+- No actual backend or database connection.
+- No real user authentication.
+
+
+4. CONCLUSION
+-------------
+The dashboard provides a simple way to view, search, filter and update battery warranty claims. Future backend integration can make it suitable for real-world company use.
